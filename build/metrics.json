@@ -1,0 +1,651 @@
+{
+  "ascent_px": 66.0,
+  "descent_px": 42.5,
+  "canvas_height": 110,
+  "glyphs": [
+    {
+      "glyphname": "A",
+      "codepoint": 65,
+      "width": 49,
+      "eps": "build/traced/u0041.eps",
+      "match_confidence": 0.9860174059867859
+    },
+    {
+      "glyphname": "a",
+      "codepoint": 97,
+      "width": 51,
+      "eps": "build/traced/u0061.eps",
+      "match_confidence": 0.9673632383346558
+    },
+    {
+      "glyphname": "B",
+      "codepoint": 66,
+      "width": 59,
+      "eps": "build/traced/u0042.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "b",
+      "codepoint": 98,
+      "width": 65,
+      "eps": "build/traced/u0062.eps",
+      "match_confidence": 0.9827545881271362
+    },
+    {
+      "glyphname": "C",
+      "codepoint": 67,
+      "width": 53,
+      "eps": "build/traced/u0043.eps",
+      "match_confidence": 0.9999982118606567
+    },
+    {
+      "glyphname": "c",
+      "codepoint": 99,
+      "width": 55,
+      "eps": "build/traced/u0063.eps",
+      "match_confidence": 0.9906842708587646
+    },
+    {
+      "glyphname": "D",
+      "codepoint": 68,
+      "width": 73,
+      "eps": "build/traced/u0044.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "d",
+      "codepoint": 100,
+      "width": 68,
+      "eps": "build/traced/u0064.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "E",
+      "codepoint": 69,
+      "width": 71,
+      "eps": "build/traced/u0045.eps",
+      "match_confidence": 0.9999892115592957
+    },
+    {
+      "glyphname": "e",
+      "codepoint": 101,
+      "width": 61,
+      "eps": "build/traced/u0065.eps",
+      "match_confidence": 0.9611251354217529
+    },
+    {
+      "glyphname": "F",
+      "codepoint": 70,
+      "width": 66,
+      "eps": "build/traced/u0046.eps",
+      "match_confidence": 0.9999934434890747
+    },
+    {
+      "glyphname": "f",
+      "codepoint": 102,
+      "width": 57,
+      "eps": "build/traced/u0066.eps",
+      "match_confidence": 0.9999918937683105
+    },
+    {
+      "glyphname": "G",
+      "codepoint": 71,
+      "width": 73,
+      "eps": "build/traced/u0047.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "g",
+      "codepoint": 103,
+      "width": 75,
+      "eps": "build/traced/u0067.eps",
+      "match_confidence": 0.9999995827674866
+    },
+    {
+      "glyphname": "H",
+      "codepoint": 72,
+      "width": 64,
+      "eps": "build/traced/u0048.eps",
+      "match_confidence": 0.999997615814209
+    },
+    {
+      "glyphname": "h",
+      "codepoint": 104,
+      "width": 64,
+      "eps": "build/traced/u0068.eps",
+      "match_confidence": 0.999992311000824
+    },
+    {
+      "glyphname": "I",
+      "codepoint": 73,
+      "width": 69,
+      "eps": "build/traced/u0049.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "i",
+      "codepoint": 105,
+      "width": 37,
+      "eps": "build/traced/u0069.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "J",
+      "codepoint": 74,
+      "width": 75,
+      "eps": "build/traced/u004A.eps",
+      "match_confidence": 0.9999997615814209
+    },
+    {
+      "glyphname": "j",
+      "codepoint": 106,
+      "width": 37,
+      "eps": "build/traced/u006A.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "K",
+      "codepoint": 75,
+      "width": 61,
+      "eps": "build/traced/u004B.eps",
+      "match_confidence": 0.999999463558197
+    },
+    {
+      "glyphname": "k",
+      "codepoint": 107,
+      "width": 51,
+      "eps": "build/traced/u006B.eps",
+      "match_confidence": 0.9999988675117493
+    },
+    {
+      "glyphname": "L",
+      "codepoint": 76,
+      "width": 81,
+      "eps": "build/traced/u004C.eps",
+      "match_confidence": 0.9999988079071045
+    },
+    {
+      "glyphname": "l",
+      "codepoint": 108,
+      "width": 46,
+      "eps": "build/traced/u006C.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "M",
+      "codepoint": 77,
+      "width": 75,
+      "eps": "build/traced/u004D.eps",
+      "match_confidence": 0.9999990463256836
+    },
+    {
+      "glyphname": "m",
+      "codepoint": 109,
+      "width": 63,
+      "eps": "build/traced/u006D.eps",
+      "match_confidence": 0.9721904993057251
+    },
+    {
+      "glyphname": "N",
+      "codepoint": 78,
+      "width": 56,
+      "eps": "build/traced/u004E.eps",
+      "match_confidence": 0.9999901652336121
+    },
+    {
+      "glyphname": "n",
+      "codepoint": 110,
+      "width": 51,
+      "eps": "build/traced/u006E.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "O",
+      "codepoint": 79,
+      "width": 63,
+      "eps": "build/traced/u004F.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "o",
+      "codepoint": 111,
+      "width": 37,
+      "eps": "build/traced/u006F.eps",
+      "match_confidence": 0.9562591314315796
+    },
+    {
+      "glyphname": "P",
+      "codepoint": 80,
+      "width": 61,
+      "eps": "build/traced/u0050.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "p",
+      "codepoint": 112,
+      "width": 52,
+      "eps": "build/traced/u0070.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "Q",
+      "codepoint": 81,
+      "width": 79,
+      "eps": "build/traced/u0051.eps",
+      "match_confidence": 0.9999949932098389
+    },
+    {
+      "glyphname": "q",
+      "codepoint": 113,
+      "width": 76,
+      "eps": "build/traced/u0071.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "R",
+      "codepoint": 82,
+      "width": 76,
+      "eps": "build/traced/u0052.eps",
+      "match_confidence": 0.9999974370002747
+    },
+    {
+      "glyphname": "r",
+      "codepoint": 114,
+      "width": 57,
+      "eps": "build/traced/u0072.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "S",
+      "codepoint": 83,
+      "width": 72,
+      "eps": "build/traced/u0053.eps",
+      "match_confidence": 0.90300452709198
+    },
+    {
+      "glyphname": "s",
+      "codepoint": 115,
+      "width": 80,
+      "eps": "build/traced/u0073.eps",
+      "match_confidence": 0.9999862313270569
+    },
+    {
+      "glyphname": "T",
+      "codepoint": 84,
+      "width": 62,
+      "eps": "build/traced/u0054.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "t",
+      "codepoint": 116,
+      "width": 41,
+      "eps": "build/traced/u0074.eps",
+      "match_confidence": 0.9999975562095642
+    },
+    {
+      "glyphname": "V",
+      "codepoint": 86,
+      "width": 63,
+      "eps": "build/traced/u0056.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "v",
+      "codepoint": 118,
+      "width": 59,
+      "eps": "build/traced/u0076.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "W",
+      "codepoint": 87,
+      "width": 68,
+      "eps": "build/traced/u0057.eps",
+      "match_confidence": 0.9999973177909851
+    },
+    {
+      "glyphname": "w",
+      "codepoint": 119,
+      "width": 48,
+      "eps": "build/traced/u0077.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "X",
+      "codepoint": 88,
+      "width": 57,
+      "eps": "build/traced/u0058.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "x",
+      "codepoint": 120,
+      "width": 43,
+      "eps": "build/traced/u0078.eps",
+      "match_confidence": 0.999995768070221
+    },
+    {
+      "glyphname": "Y",
+      "codepoint": 89,
+      "width": 53,
+      "eps": "build/traced/u0059.eps",
+      "match_confidence": 0.9999960660934448
+    },
+    {
+      "glyphname": "y",
+      "codepoint": 121,
+      "width": 61,
+      "eps": "build/traced/u0079.eps",
+      "match_confidence": 0.9999978542327881
+    },
+    {
+      "glyphname": "Z",
+      "codepoint": 90,
+      "width": 79,
+      "eps": "build/traced/u005A.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "z",
+      "codepoint": 122,
+      "width": 74,
+      "eps": "build/traced/u007A.eps",
+      "match_confidence": 0.9999951124191284
+    },
+    {
+      "glyphname": "zero",
+      "codepoint": 48,
+      "width": 80,
+      "eps": "build/traced/u0030.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "one",
+      "codepoint": 49,
+      "width": 64,
+      "eps": "build/traced/u0031.eps",
+      "match_confidence": 0.9968400597572327
+    },
+    {
+      "glyphname": "two",
+      "codepoint": 50,
+      "width": 73,
+      "eps": "build/traced/u0032.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "three",
+      "codepoint": 51,
+      "width": 90,
+      "eps": "build/traced/u0033.eps",
+      "match_confidence": 0.9999994039535522
+    },
+    {
+      "glyphname": "four",
+      "codepoint": 52,
+      "width": 81,
+      "eps": "build/traced/u0034.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "five",
+      "codepoint": 53,
+      "width": 83,
+      "eps": "build/traced/u0035.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "six",
+      "codepoint": 54,
+      "width": 74,
+      "eps": "build/traced/u0036.eps",
+      "match_confidence": 0.9745628833770752
+    },
+    {
+      "glyphname": "seven",
+      "codepoint": 55,
+      "width": 59,
+      "eps": "build/traced/u0037.eps",
+      "match_confidence": 0.9226005673408508
+    },
+    {
+      "glyphname": "eight",
+      "codepoint": 56,
+      "width": 56,
+      "eps": "build/traced/u0038.eps",
+      "match_confidence": 0.9786319136619568
+    },
+    {
+      "glyphname": "nine",
+      "codepoint": 57,
+      "width": 72,
+      "eps": "build/traced/u0039.eps",
+      "match_confidence": 0.9518105387687683
+    },
+    {
+      "glyphname": "period",
+      "codepoint": 46,
+      "width": 78,
+      "eps": "build/traced/u002E.eps",
+      "match_confidence": 0.9492335319519043
+    },
+    {
+      "glyphname": "comma",
+      "codepoint": 44,
+      "width": 80,
+      "eps": "build/traced/u002C.eps",
+      "match_confidence": 0.9999947547912598
+    },
+    {
+      "glyphname": "exclam",
+      "codepoint": 33,
+      "width": 82,
+      "eps": "build/traced/u0021.eps",
+      "match_confidence": 0.9999865889549255
+    },
+    {
+      "glyphname": "question",
+      "codepoint": 63,
+      "width": 83,
+      "eps": "build/traced/u003F.eps",
+      "match_confidence": 0.9999780058860779
+    },
+    {
+      "glyphname": "colon",
+      "codepoint": 58,
+      "width": 66,
+      "eps": "build/traced/u003A.eps",
+      "match_confidence": 0.9999967217445374
+    },
+    {
+      "glyphname": "semicolon",
+      "codepoint": 59,
+      "width": 82,
+      "eps": "build/traced/u003B.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "quotesingle",
+      "codepoint": 39,
+      "width": 69,
+      "eps": "build/traced/u0027.eps",
+      "match_confidence": 0.9999929666519165
+    },
+    {
+      "glyphname": "quotedbl",
+      "codepoint": 34,
+      "width": 70,
+      "eps": "build/traced/u0022.eps",
+      "match_confidence": 0.9999769330024719
+    },
+    {
+      "glyphname": "hyphen",
+      "codepoint": 45,
+      "width": 74,
+      "eps": "build/traced/u002D.eps",
+      "match_confidence": 0.9999993443489075
+    },
+    {
+      "glyphname": "parenleft",
+      "codepoint": 40,
+      "width": 62,
+      "eps": "build/traced/u0028.eps",
+      "match_confidence": 0.9999881982803345
+    },
+    {
+      "glyphname": "parenright",
+      "codepoint": 41,
+      "width": 68,
+      "eps": "build/traced/u0029.eps",
+      "match_confidence": 0.999993085861206
+    },
+    {
+      "glyphname": "less",
+      "codepoint": 60,
+      "width": 81,
+      "eps": "build/traced/u003C.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "greater",
+      "codepoint": 62,
+      "width": 77,
+      "eps": "build/traced/u003E.eps",
+      "match_confidence": 0.9999866485595703
+    },
+    {
+      "glyphname": "bracketleft",
+      "codepoint": 91,
+      "width": 70,
+      "eps": "build/traced/u005B.eps",
+      "match_confidence": 0.9999890327453613
+    },
+    {
+      "glyphname": "bracketright",
+      "codepoint": 93,
+      "width": 63,
+      "eps": "build/traced/u005D.eps",
+      "match_confidence": 0.9763394594192505
+    },
+    {
+      "glyphname": "braceleft",
+      "codepoint": 123,
+      "width": 66,
+      "eps": "build/traced/u007B.eps",
+      "match_confidence": 0.9999974370002747
+    },
+    {
+      "glyphname": "braceright",
+      "codepoint": 125,
+      "width": 56,
+      "eps": "build/traced/u007D.eps",
+      "match_confidence": 0.9999879002571106
+    },
+    {
+      "glyphname": "underscore",
+      "codepoint": 95,
+      "width": 70,
+      "eps": "build/traced/u005F.eps",
+      "match_confidence": 0.9999644756317139
+    },
+    {
+      "glyphname": "equal",
+      "codepoint": 61,
+      "width": 74,
+      "eps": "build/traced/u003D.eps",
+      "match_confidence": 0.9999709129333496
+    },
+    {
+      "glyphname": "plus",
+      "codepoint": 43,
+      "width": 70,
+      "eps": "build/traced/u002B.eps",
+      "match_confidence": 0.9496550559997559
+    },
+    {
+      "glyphname": "grave",
+      "codepoint": 96,
+      "width": 71,
+      "eps": "build/traced/u0060.eps",
+      "match_confidence": 0.9999761581420898
+    },
+    {
+      "glyphname": "asciitilde",
+      "codepoint": 126,
+      "width": 88,
+      "eps": "build/traced/u007E.eps",
+      "match_confidence": 0.9999586939811707
+    },
+    {
+      "glyphname": "at",
+      "codepoint": 64,
+      "width": 87,
+      "eps": "build/traced/u0040.eps",
+      "match_confidence": 0.999992847442627
+    },
+    {
+      "glyphname": "numbersign",
+      "codepoint": 35,
+      "width": 84,
+      "eps": "build/traced/u0023.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "dollar",
+      "codepoint": 36,
+      "width": 76,
+      "eps": "build/traced/u0024.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "percent",
+      "codepoint": 37,
+      "width": 80,
+      "eps": "build/traced/u0025.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "asciicircum",
+      "codepoint": 94,
+      "width": 82,
+      "eps": "build/traced/u005E.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "ampersand",
+      "codepoint": 38,
+      "width": 81,
+      "eps": "build/traced/u0026.eps",
+      "match_confidence": 0.9999933242797852
+    },
+    {
+      "glyphname": "asterisk",
+      "codepoint": 42,
+      "width": 89,
+      "eps": "build/traced/u002A.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "slash",
+      "codepoint": 47,
+      "width": 78,
+      "eps": "build/traced/u002F.eps",
+      "match_confidence": 0.9999804496765137
+    },
+    {
+      "glyphname": "backslash",
+      "codepoint": 92,
+      "width": 82,
+      "eps": "build/traced/u005C.eps",
+      "match_confidence": 1.0
+    },
+    {
+      "glyphname": "bar",
+      "codepoint": 124,
+      "width": 72,
+      "eps": "build/traced/u007C.eps",
+      "match_confidence": 0.9999924302101135
+    }
+  ]
+}
